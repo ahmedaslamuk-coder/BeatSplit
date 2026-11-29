@@ -1,6 +1,6 @@
 # BeatSplit
 
-**Collaborative Creator & Royalty Splits** · Blockchain Technology for Business (MG3012) · BSFT, semester 5
+**Collaborative Creator & Royalty Splits** · Blockchain Technology for Business (MG3012) · BSFT, semester 7
 
 A musician and producer release *Midnight Signal* with a 60% / 40% split. A listener buys a 10 BEAT license. In the same Sepolia transaction, the musician receives 6 BEAT, the producer receives 4 BEAT, and the buyer receives an on-chain license record. Four paid plays at 0.5 BEAT each then add 1.2 and 0.8 BEAT to their earnings. The same contract can register a design or a written work.
 
